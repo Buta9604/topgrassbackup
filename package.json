@@ -1,0 +1,11 @@
+{
+  "name": "topgrass-recommendations-api",
+  "version": "1.0.0",
+  "description": "Backend API for Top Grass recommendations",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  }
+}
